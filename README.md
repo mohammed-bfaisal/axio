@@ -103,10 +103,4 @@ Please keep PRs focused and include a short description of what changed and why.
 
 ---
 
-## 📄 License
-
-MIT — free to use, fork, and build on.
-
----
-
 <p align="center">If this saved you time, a ⭐ on GitHub goes a long way. Thank you!</p>
